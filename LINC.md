@@ -1,6 +1,6 @@
 Welcome to the LINC wiki!
 
-Frequently asked questions
+Frequently asked questions (but no answers yet)
 
 - What is LINC?
 
