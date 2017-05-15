@@ -78,13 +78,15 @@ a name, which should be unique (we check, don't worry), a description of your si
 where the error pages are or should be stored, and the viewer protocol. If you wish to
 do so, you can also add custom domain names. 
 
-![alt text](https://cloud.githubusercontent.com/assets/468748/25799781/039b3758-3419-11e7-9c7d-b69fbe14920a.png "linc publish")
+![alt text](https://cloud.githubusercontent.com/assets/468748/26051194/03b3ee9e-3994-11e7-92c3-21db73f3cabd.png "linc publish")
 
-LINC will now show you the changes that will be made to `package.json` and ask you if
-this looks okay. If not, press N, No, or Ctrl-C, and the command will terminate. Otherwise,
-type Y (or Enter). 
+LINC will now show you the changes that will be made to `package.json`.
 
-![alt text](https://cloud.githubusercontent.com/assets/468748/25799787/0a6fb446-3419-11e7-86f4-47708be8cf5c.png "linc publish")
+![alt text](https://cloud.githubusercontent.com/assets/468748/26051201/0bc388ba-3994-11e7-9111-44f627b1993c.png "linc publish")
+
+Next, LINC will ask if this looks okay. If not, press N, No, or Ctrl-C, and the command will terminate. Otherwise, type Y (or Enter). 
+
+![alt text](https://cloud.githubusercontent.com/assets/468748/26051212/12556e8c-3994-11e7-9dfb-6aacc198bc7c.png "linc publish")
 
 LINC will contact our servers to set up your site. You'll get an error message if
 anything goes wrong, but otherwise it will give you the information about your site 
