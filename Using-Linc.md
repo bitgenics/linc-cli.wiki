@@ -127,4 +127,4 @@ If you want to release again, simply re-run `linc release`, and choose a differe
 deployment key. 
 
 Please note that the latest deployment of your site can always be found at the special
-site url `https://<site-name>.linc-app.co`.
+site url `https://<site-name>.dk.linc-app.co`.
