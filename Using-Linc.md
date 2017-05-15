@@ -108,11 +108,14 @@ available.
 
 #### When you've published before
 
-If you've published your site before, naturally we don't have to ask you any more questions.
-After authorisation, your site will be uploaded immediately. When the upload has finished,
-you'll be given the URL to access your site, exactly as described before. 
+If you've published your site before, all we need is a description of your deployment. It is
+useful to provide such a description, since it will make the release process much easier.
 
-![alt text](https://cloud.githubusercontent.com/assets/468748/25800491/274e94e4-341c-11e7-9bb6-9c7718a2e3c0.png "linc deploy")
+After authorisation and entering the description, your site will be uploaded immediately. 
+When the upload has finished, you'll be given the URL to access your site, exactly as
+described before. 
+
+![alt text](https://cloud.githubusercontent.com/assets/468748/26049248/e5bce190-398c-11e7-9900-d68c90b1fc9b.png "linc deploy")
 
 ### Custom domains
 
