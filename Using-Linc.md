@@ -72,11 +72,8 @@ it to our servers. Depending on your internet connection, this may take a few mo
 
 #### When this is the first time you publish
 
-The very first time you run this command, you'll be asked some more questions about your
-site. This information we need to set up your site on our servers. You'll be asked for
-a name, which should be unique (we check, don't worry), a description of your site,
-where the error pages are or should be stored, and the viewer protocol. If you wish to
-do so, you can also add custom domain names. 
+The very first time you run this command, you'll be asked the name of your site. This name
+must be unique, but we check anyway.  
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/26051194/03b3ee9e-3994-11e7-92c3-21db73f3cabd.png "linc publish")
 
@@ -84,18 +81,13 @@ LINC will now show you the changes that will be made to `package.json`.
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/26051201/0bc388ba-3994-11e7-9111-44f627b1993c.png "linc publish")
 
-Next, LINC will ask if this looks okay. If not, press N, No, or Ctrl-C, and the command will terminate. Otherwise, type Y (or Enter). 
+Finally, LINC will ask if this looks okay. If not, press N, No, or Ctrl-C, and the command will terminate. Otherwise, type Y (or Enter). 
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/26051212/12556e8c-3994-11e7-9dfb-6aacc198bc7c.png "linc publish")
 
-LINC will contact our servers to set up your site. You'll get an error message if
-anything goes wrong, but otherwise it will give you the information about your site 
-that you'll need in a later stage, like the site URL. (You'll use this URL to point 
-custom domains to.)
+LINC will ask you for a description, then contact our servers to set up your site. You'll get
+an error message if anything goes wrong, but otherwise it will give you the site URL.
 
-Immediately after setting up your site, the site package will be uploaded. LINC will 
-tell you the location where you can access it (you don't need to use custom domains
-at this stage). 
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/25799795/1066a21a-3419-11e7-80b2-d61a032e3268.png "linc publish")
 
