@@ -9,7 +9,7 @@ simply add -h to show the options for the subcommand, like so:
 
 `linc domain -h`
 
-### Creating a site
+### Creating a new site
 
 Creating a site is easy too. Just run `linc init` in a directory that is set up as an npm
 package (meaning that at some point you've run `npm init` to create `package.json`). This
