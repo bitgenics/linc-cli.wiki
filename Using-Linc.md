@@ -88,18 +88,6 @@ Finally, LINC will ask if this looks okay. If not, press N, No, or Ctrl-C, and t
 LINC will ask you for a description, then contact our servers to set up your site. You'll get
 an error message if anything goes wrong, but otherwise it will give you the site URL.
 
-
-![alt text](https://cloud.githubusercontent.com/assets/468748/25799795/1066a21a-3419-11e7-80b2-d61a032e3268.png "linc publish")
-
-Once the upload has finished, you will be notified, and your deployment's main information 
-will be shown. Deployments are uniquely identified using a so-called deployment key, which 
-is based on your actual website code, the site name, and the settings that you choose to
-use with your site. A deployment URL is shown, which you can use to access the site after
-it has been published. It may take a few moments for your latest deployment to become 
-available.
-
-![alt text](https://cloud.githubusercontent.com/assets/468748/25605419/3d311d7e-2f3d-11e7-8adb-b09d0e48b8d1.png "linc deploy")
-
 #### When you've published before
 
 If you've published your site before, all we need is a description of your deployment. It is
