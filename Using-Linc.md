@@ -98,13 +98,13 @@ described before.
 
 In order to use more advanced options that LINC offers, you need to set up your site within our back end. This is achieved by running the command `linc site create`. This will run you through a couple of questions:
 
-[Image 1 goes here]
+![alt text](https://cloud.githubusercontent.com/assets/468748/26186043/6140f71c-3bc1-11e7-9ada-d2e11f091762.png "linc site create")
 
 If you haven't already entered a site name, you will be asked to enter one here. This won't be necessary if you have already published your site in an earlier stage. Other questions you will be asked are a site description, the viewer protocol (http or https), a directory containing error pages, and optional custom domains. If an errors directory doesn't exist yet, we'll create one for you and put templates in there. Please add this directory to your repository. 
 
 When you accept the provided information, a site will be created for you in the back end, and your package.json will be updated if needed. More importantly, you will be given a site-specific URL which you should use for setting up any custom domains you have provided (or will provide). This URL has the form `prod.linc-demo.client.linc.sh`, and you should use it as a CNAME destination for your custom domain in DNS. 
 
-[Image 2 goes here]
+![alt text](https://cloud.githubusercontent.com/assets/468748/26186046/67b30f18-3bc1-11e7-8611-bc13753dbe1a.png "linc site create") 
 
 ### Custom domains
 
