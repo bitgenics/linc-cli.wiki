@@ -9,14 +9,9 @@ simply add -h to show the options for the subcommand, like so:
 
 `linc domain -h`
 
-### Creating a new site
+### Initialising a project
 
-Creating a site is easy too. Just run `linc init` in a directory that is set up as an npm
-package (meaning that at some point you've run `npm init` to create `package.json`). This
-command will run you through a couple of questions about your site (look at it as a project).
-At this point, you will only need to provide information that is necessary to use LINC 
-locally. After initialising, you can build your site using `linc build`, and run it locally
-from your machine using `linc serve`. 
+Initialising a project (we call it a site) is easy too. Just run `linc init` in a directory that is set up as an npm package (meaning that at some point you've run `npm init` to create `package.json`). This command will run you through a couple of questions about your site (look at it as a project). At this point, you will only need to provide information that is necessary to use LINC locally. After initialising, you can build your site using `linc build`, and run it locally from your machine using `linc serve`. 
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/25793768/9d298212-3400-11e7-9685-5872d3916338.png "linc init")
 
@@ -98,6 +93,18 @@ When the upload has finished, you'll be given the URL to access your site, exact
 described before. 
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/26049248/e5bce190-398c-11e7-9900-d68c90b1fc9b.png "linc deploy")
+
+## Advanced LINC options
+
+In order to use more advanced options that LINC offers, you need to set up your site within our back end. This is achieved by running the command `linc site create`. This will run you through a couple of questions:
+
+[Image 1 goes here]
+
+If you haven't already entered a site name, you will be asked to enter one here. This won't be necessary if you have already published your site in an earlier stage. Other questions you will be asked are a site description, the viewer protocol (http or https), a directory containing error pages, and optional custom domains. If an errors directory doesn't exist yet, we'll create one for you and put templates in there. Please add this directory to your repository. 
+
+When you accept the provided information, a site will be created for you in the back end, and your package.json will be updated if needed. More importantly, you will be given a site-specific URL which you should use for setting up any custom domains you have provided (or will provide). This URL has the form `prod.linc-demo.client.linc.sh`, and you should use it as a CNAME destination for your custom domain in DNS. 
+
+[Image 2 goes here]
 
 ### Custom domains
 
