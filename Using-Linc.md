@@ -96,7 +96,11 @@ described before.
 
 ## Advanced LINC options
 
-In order to use more advanced options that LINC offers, you need to set up your site within our back end. This is achieved by running the command `linc site create`. This will run you through a couple of questions:
+In order to use more advanced options that LINC offers, you need to set up your site within our back end. 
+
+### Setting up your site for advanced usage
+
+This is achieved by running the command `linc site create`. This will run you through a couple of questions:
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/26186043/6140f71c-3bc1-11e7-9ada-d2e11f091762.png "linc site create")
 
