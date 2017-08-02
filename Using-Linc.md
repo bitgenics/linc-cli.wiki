@@ -163,3 +163,7 @@ again, it won't break anything.
 
 After you've authorised LINC to be used inside your Slack, you will be directed to a special
 web page indicating whether the integration succeeded or not. 
+
+![slack-succeeded](https://user-images.githubusercontent.com/468748/28859599-d8a5dd18-778a-11e7-9e6c-6fbfc7bbf22b.png "Slack integration successful")
+
+From now on, you'll see updates about deployments and releases in your Slack. 
