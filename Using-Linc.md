@@ -155,6 +155,8 @@ you to Slack. (In case the link doesn't open automatically, just click it like y
 other link inside a console.) Choose the channel you want to integrate into, and accept your 
 settings. 
 
+![linc-slack](https://user-images.githubusercontent.com/468748/28859545-76019526-778a-11e7-9698-11ffc329e836.png "Start Slack integration")
+
 If you are already authorised, you'll be asked if you want to authorise again. At this time, 
 there's not much point in doing so, but there's also no harm. So don't worry if you do authorise
 again, it won't break anything.
