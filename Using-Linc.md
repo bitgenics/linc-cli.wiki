@@ -139,3 +139,25 @@ deployment key.
 
 Please note that the latest deployment of your site can always be found at the special
 site url `https://<site-name>.dk.linc-app.co`.
+
+### Integrate LINC in your Slack
+
+If you are using Slack, you might want to consider integration LINC with your Slack. This will
+give you updates of what's happening with your site in a channel of your choice. In the future,
+it will enable you to control the LINC workflow from within Slack, how cool is that? 
+
+To integrate LINC in your Slack, simply issue the following command:
+
+```linc slack authorise```
+
+This command will fetch a unique URL that will open automatically in your browser and redirects
+you to Slack. (In case the link doesn't open automatically, just click it like you would any
+other link inside a console.) Choose the channel you want to integrate into, and accept your 
+settings. 
+
+If you are already authorised, you'll be asked if you want to authorise again. At this time, 
+there's not much point in doing so, but there's also no harm. So don't worry if you do authorise
+again, it won't break anything.
+
+After you've authorised LINC to be used inside your Slack, you will be directed to a special
+web page indicating whether the integration succeeded or not. 
