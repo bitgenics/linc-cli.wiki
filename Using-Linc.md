@@ -202,6 +202,8 @@ For Bitbucket, run the following command:
 
 ```linc vcs hook bitbucket create```
 
+![slack-succeeded](https://user-images.githubusercontent.com/468748/29305935-c0834886-81cd-11e7-8cd9-e3a6e4b6ba4a.png "Create a new webhook")
+
 You will be asked the URL of your repository. We're fairly flexible with how that should look, but if you use the URL you'd use to clone the repository that will work just fine. Paste it in the console and press `<Enter>`.
 
 After entering your repository's URL, we will automatically set up the webhook. Please note that setting up a new webhook for a site will overwrite the existing one. This should not be a problem however.
@@ -215,3 +217,5 @@ Deleting an existing webhook is easy. For GitHub, run the following command:
 For Bitbucket, run the following command:
 
 ```linc vcs hook bitbucket delete```
+
+![slack-succeeded](https://user-images.githubusercontent.com/468748/29305940-c6c5f84c-81cd-11e7-8821-da70f9a66ea5.png "Delete existing webhook")
