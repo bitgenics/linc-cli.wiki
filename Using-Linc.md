@@ -11,7 +11,7 @@ simply add -h to show the options for the subcommand, like so:
 
 ### Initialising a project
 
-Initialising a project (we call it a site) is easy too. Just run `linc init` in a directory that is set up as an npm package (meaning that at some point you've run `npm init` to create `package.json`). This command will run you through a couple of questions about your site (look at it as a project). At this point, you will only need to provide information that is necessary to use LINC locally. After initialising, you can build your site using `linc build`, and run it locally from your machine using `linc serve`. 
+Initialising a project (we call it a site) is easy too. Just run `linc init` (`create` is an alias of `init`, so that works too) in a directory that is set up as an npm package (meaning that at some point you've run `npm init` to create `package.json`). This command will run you through a couple of questions about your site (look at it as a project). At this point, you will only need to provide information that is necessary to use LINC locally. After initialising, you can build your site using `linc build`, and run it locally from your machine using `linc serve`. 
 
 ![alt text](https://cloud.githubusercontent.com/assets/468748/25793768/9d298212-3400-11e7-9685-5872d3916338.png "linc init")
 
