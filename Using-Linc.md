@@ -2,7 +2,7 @@
 
 `linc -h` will show you the available commands. 
 
-![alt text](https://cloud.githubusercontent.com/assets/468748/25794513/d32e6bd6-3403-11e7-9258-f371c546f15b.png "linc usage")
+![alt text](https://user-images.githubusercontent.com/468748/29306068-4d43ad7e-81ce-11e7-861a-2ad589971a6b.png "linc usage")
 
 If a command has subcommands, like `linc domain`, 
 simply add -h to show the options for the subcommand, like so: 
