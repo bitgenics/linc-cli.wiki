@@ -176,7 +176,7 @@ To create a new webhook, run the following command:
 
 ```linc webhook create```
 
-Next, enter your GitHub username and the special access token. LINC will explain how to get such an access token, but in short you can get it through the GitHub dashboard: create an access token by clicking on your profile picture in GitHub, selecting 'Settings', then 'Personal Access Tokens' at the left. _Make sure to copy your token before closing, you won't be able to see it ever again._ You should allow the scope *repo* for full access. For your peace of mind: you can always delete your token and create a new one. 
+Next, enter your GitHub username and the special access token. LINC will explain how to get such an access token, but in short you can get it through the GitHub dashboard: create an access token by clicking on your profile picture in GitHub, selecting 'Settings', then 'Personal Access Tokens' at the left. _Make sure to copy your token before closing, you won't be able to see it ever again._ You should allow the scope **repo** for full access. For your peace of mind: you can always delete your token and create a new one. 
 
 To delete the existing webhook, run the following command:
 
