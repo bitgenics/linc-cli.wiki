@@ -167,3 +167,51 @@ web page indicating whether the integration succeeded or not.
 ![slack-succeeded](https://user-images.githubusercontent.com/468748/28859599-d8a5dd18-778a-11e7-9e6c-6fbfc7bbf22b.png "Slack integration successful")
 
 From now on, you'll see updates about deployments and releases in your Slack. 
+
+### Integrate LINC with GitHub or Bitbucket (from version 1.3.0)
+
+You can now integrate LINC with your favourite Version Control System (VCS). Well, if your favourite VCS is GitHub or Bitbucket, that is. For most, that will be the case. Integrating LINC with your VCS means you can use the automatic build feature that LINC. By setting up a webhook that triggers upon a `git push` you can tell LINC to start building and deploying a new version immediately. Please note that it is very useful to integrate LINC with Slack first, so you will get messages about its progress.
+
+Integrating LINC with your VCS happens in two steps. First, you authorise (using OAuth2) LINC to access your VCS. Next, you set up a webhook for automatically building and deploying your project.
+
+#### Authorise your VCS
+
+For GitHub, run the following command:
+
+```linc vcs authorise github```
+
+For Bitbucket, run the following command:
+
+```linc vcs authorise bitbucket```
+
+This command will fetch a specially crafted URL that will be opened automatically in your browser. If this doesn't happen, simply use the URL shown in console (either click it or copy-paste into your browser). 
+
+You will now be directed to a page in your VCS asking you to grant LINC access to a) your repositories and b) webhooks. Please note that for Bitbucket we only ask for read access, but for GitHub we unfortunately have to ask for read-write access.
+
+You will have to allow access, then click 'Next'. You will now be directed back to a special LINC page that will show whether or not the integration was successful. After integrating LINC and your VCS, you can easily revoke access for LINC in your VCS. Please follow the pointers your VCS provides. 
+
+Please note that there is no harm in reauthorising LINC while it is already authorised. 
+
+#### Set up a webhook
+
+For GitHub, run the following command:
+
+```linc vcs hook github create```
+
+For Bitbucket, run the following command:
+
+```linc vcs hook bitbucket create```
+
+You will be asked the URL of your repository. We're fairly flexible with how that should look, but if you use the URL you'd use to clone the repository that will work just fine. Paste it in the console and press `<Enter>`.
+
+After entering your repository's URL, we will automatically set up the webhook. Please note that setting up a new webhook for a site will overwrite the existing one. This should not be a problem however.
+
+#### Deleting a webhook
+
+Deleting an existing webhook is easy. For GitHub, run the following command:
+
+```linc vcs hook github delete```
+
+For Bitbucket, run the following command:
+
+```linc vcs hook bitbucket delete```
