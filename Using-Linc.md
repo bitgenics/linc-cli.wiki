@@ -168,22 +168,6 @@ web page indicating whether the integration succeeded or not.
 
 From now on, you'll see updates about deployments and releases in your Slack. 
 
-### Create a webhook in GitHub
-
-GitHub offers the possibility to create special access credentials if you want to allow someone (or some system) access to your repository. With LINC, you can use these credentials to set up a webhook that will allow automatic building and deploying. 
-
-To create a new webhook, run the following command: 
-
-```linc webhook create```
-
-Next, enter your GitHub username and the special access token. LINC will explain how to get such an access token, but in short you can get it through the GitHub dashboard: create an access token by clicking on your profile picture in GitHub, selecting 'Settings', then 'Personal Access Tokens' at the left. _Make sure to copy your token before closing, you won't be able to see it ever again._ You should allow the scope **repo** for full access. For your peace of mind: you can always delete your token and create a new one. 
-
-To delete the existing webhook, run the following command:
-
-```linc webhook delete```
-
-Please note that it is probably safer to set up your GitHub webhook using OAuth2 authorisation. Also, using OAuth2 prevents having to create your own passwords, and makes for a smoother experience. 
-
 ### Integrate LINC with GitHub or Bitbucket (from version 1.3.0)
 
 You can now integrate LINC with your favourite Version Control System (VCS). Well, if your favourite VCS is GitHub or Bitbucket, that is. For most, that will be the case. Integrating LINC with your VCS means you can use the automatic build feature that LINC. By setting up a webhook that triggers upon a `git push` you can tell LINC to start building and deploying a new version immediately. Please note that it is very useful to integrate LINC with Slack first, so you will get messages about its progress.
@@ -235,3 +219,20 @@ For Bitbucket, run the following command:
 ```linc vcs hook bitbucket delete```
 
 ![slack-succeeded](https://user-images.githubusercontent.com/468748/29305940-c6c5f84c-81cd-11e7-8821-da70f9a66ea5.png "Delete existing webhook")
+
+### Create a webhook in GitHub (Alternative)
+
+GitHub offers the possibility to create special access credentials if you want to allow someone (or some system) access to your repository. With LINC, you can use these credentials to set up a webhook that will allow automatic building and deploying. 
+
+To create a new webhook, run the following command: 
+
+```linc webhook create```
+
+Next, enter your GitHub username and the special access token. LINC will explain how to get such an access token, but in short you can get it through the GitHub dashboard: create an access token by clicking on your profile picture in GitHub, selecting 'Settings', then 'Personal Access Tokens' at the left. _Make sure to copy your token before closing, you won't be able to see it ever again._ You should allow the scope **repo** for full access. For your peace of mind: you can always delete your token and create a new one. 
+
+To delete the existing webhook, run the following command:
+
+```linc webhook delete```
+
+Please note that it is probably safer to set up your GitHub webhook using OAuth2 authorisation. Also, using OAuth2 prevents having to create your own passwords, and makes for a smoother experience. 
+
