@@ -1,0 +1,1 @@
+You may encounter some error messages such as "Module not found: Error: Can't resolve './reducer'" please ensure that in your linc.config.js file you update the defaults to reflect any differences in your files paths.
