@@ -37,11 +37,11 @@ In the following paragraphs, we will look at the various configuration options m
 
 ## Table of Contents 
 
-[Routing](#routing)
-[Getting State](#state)
-[Higher Order Components](#higher-order)
-[Rendering](#rendering)
-[Others](#rendering)
+1. [Routing](#routing)
+2. [Getting State](#state)
+3. [Higher Order Components](#higher-order)
+4. [Rendering](#rendering)
+5. [Others](#rendering)
 
 ### Routing <a name="routing"></a>
 
