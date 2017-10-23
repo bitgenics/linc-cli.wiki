@@ -1,1 +1,1 @@
-[react-redux-routerv3]
+[React Redux Routerv3](react-redux-routerv3)
