@@ -44,7 +44,8 @@ In the following paragraphs, we will look at the various configuration options m
 4. [Rendering](#rendering)
 5. [Others](#rendering)
 
-### Routing <a name="routing"></a>
+<a name="routing"></a>
+### Routing 
 
 ```
 import routes from './routes';
@@ -161,12 +162,14 @@ export default config;
 As explained in the introduction, this page assumed we will handle state using Redux and Thunk (the latter for handling asynchronous actions). In order to make this work, we need to include `thunk` (from `redux-thunk`) and our own reducers, which we will put in the directory `reducers/`. We will also have actions, which we will put in the directory `actions`/, and which will be explicitly loaded into the reducers. 
 
 
+<a name="higher-order"></a>
+### Higher order components for State 
 
-### Higher order components for State <a name="higher-order"></a>
+<a name="rendering"></a>
+### Rendering
 
-### Rendering <a name="rendering"></a>
-
-### Others <a name="others"></a>
+<a name="others"></a>
+### Others 
 
 ```
 import Helmet from 'react-helmet'
