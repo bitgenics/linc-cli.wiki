@@ -1,16 +1,16 @@
-Welcome to the LINC wiki!
+Welcome to the Linc wiki!
 
 Frequently asked questions (but no answers yet)
 
-- What is LINC?
+- What is Linc?
 
-- How can I start using LINC?
+- How can I start using Linc?
 
-- Do I need to create an account to use LINC?
+- Do I need to create an account to use Linc?
 
 - Which client profiles are supported? 
 
-- What does the LINC config file do? 
+- What does the Linc config file do? 
 
 - How can I publish my site? 
 
