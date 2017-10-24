@@ -1,8 +1,8 @@
 # Getting State
 
 ### `config.redux`
-####   - `config.redux.reducer`
-####   - `config.redux.middleware`
+####   - `config.redux.reducer` (`Reducer`)
+####   - `config.redux.middleware` (`[]`)
 
 ```
 import thunk from 'redux-thunk'
