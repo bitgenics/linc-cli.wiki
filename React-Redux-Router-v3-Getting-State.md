@@ -33,14 +33,16 @@ import config from './linc.config.js'
 // This describes the middleware that will be added to Redux (if any).
 const configMiddleware = config.redux.middleware || [];
 
-// This describes the initial state for the application. It is either the initial state from
-// the server side rendering, the configure initial state, or an empty state.
+// This describes the initial state for the application. It is either 
+// the initial state from the server side rendering, the configure 
+// initial state, or an empty state.
 const initialState = (window && window.__INITIALSTATE__) || config.redux.initialState || {};
 
 // This is for inspection in the browser
 const composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose;
 
-// Create the store based on the root reducer, the initial state and the composed middleware.
+// Create the store based on the root reducer, the initial state
+// and the composed middleware.
 const store = createStore(
     config.redux.reducer,
     initialState,
@@ -57,7 +59,7 @@ render(
 );
 ```
 
-At the top, we import a few new items: a `Provider` from `react-redux`, and `createStore`, `applyMiddleware`, `compose` from 'redux'. Further down we then initialise the middleware that we will be using, the initial state, and compose the middleware. The (root) reducer that is passed to `createStore` is imported from `reducers`. The `index.js` in that directory could look something like this: 
+At the top, we import a few new items: a `Provider` from `react-redux`, and `createStore`, `applyMiddleware`, `compose` from 'redux'. Further down we initialise the middleware that we will be using, the initial state, and compose the middleware. The (root) reducer is taken from the Linc configuration as shown at the top of this page. The `index.js` in that directory could look something like this: 
 
 ```
 import { combineReducers } from 'redux'
@@ -74,11 +76,24 @@ const rootReducer = combineReducers({
 export default rootReducer
 ```
 
-It imports various specific reducers, and combines them into a root reducer using `combineReducers`. If you're familiar with Redux, this pattern should be clear. 
+It imports various specific reducers, and combines them into a root reducer using `combineReducers`. If you're familiar with Redux, this pattern should be clear.
 
-Due to Server Side Rendering, a new state is passed in the renderer web page as a script tag. It would look something like this:
+As a result of our Server Side Rendering, a new state must passed into the web page. This is done inside a script tag. It looks something like this:
 
 ```<script>window.__INITIALSTATE__ = {state:{foo:"bar"}}</script>```
 
-where the state can be anything that's appropriate for your site. In order to get this state into our application, we're going to change `index.js`. 
+where the state can be anything that's appropriate for your site.
 
+The initial state is loaded inside `index.js` as shown above. Here is a reminder: 
+
+```const initialState = (window && window.__INITIALSTATE__) || config.redux.initialState || {};```
+
+The initial state is then passed into the `createStore` function as the second parameter:
+
+```
+const store = createStore(
+    config.redux.reducer,
+    initialState,
+    composeEnhancers(applyMiddleware(...configMiddleware))
+);
+```
