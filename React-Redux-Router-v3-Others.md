@@ -20,7 +20,11 @@ const config = {
 export default config
 ```
 
-There are a number of configuration options that we haven't discussed in any detail yet. As mentioned in the introduction, it's possible to use Helmet for the HTTP headers. Simply include the line `helmet: Helmet` in the `head` section. Don't forget to `import Helmet from 'react-helmet'` of course. 
+There are a number of configuration options that we haven't discussed in any detail yet. 
+
+### `config.head`
+
+As mentioned in the introduction, it's possible to use Helmet for the HTTP headers. Simply include the line `helmet: Helmet` in the `head` section. Don't forget to `import Helmet from 'react-helmet'` of course. 
 
 ### Include stylesheets
 
