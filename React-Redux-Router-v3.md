@@ -40,6 +40,6 @@ In the following paragraphs, we will look at the various configuration options m
 
 1. [Routing](React-Redux-Router-v3-Routing)
 2. [Getting State](React-Redux-Router-v3-Getting-State)
-3. [Higher Order Components](#higher-order)
-4. [Rendering](#rendering)
+3. [Higher Order Components](React-Redux-Router-v3-HOC)
+4. [Rendering](React-Redux-Router-v3-Rendering)
 5. [Others](React-Redux-Router-v3-Others)
