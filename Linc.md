@@ -1,4 +1,4 @@
-Welcome to the Linc wiki!
+## Welcome to the Linc wiki!
 
 Frequently asked questions (but no answers yet)
 
