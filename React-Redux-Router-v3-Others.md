@@ -28,9 +28,13 @@ It's possible to include CSS files inside the configuration file. These will bec
 
 ### Including polyfills
 
+### `config.polyfills`
+
 The configuration contains a section (basically a string) called `polyfills`. Polyfill is code that implements a feature in web browsers that do not support this feature. We've included a number of polyfills: `default`, `fetch`, `Symbol`, `Symbol.iterator`, `Array.prototype.find`. 
 
 ### Extended user information
+
+### `config.requestExtendedUserInfo`
 
 Some profiles support extended user information. This gives you an idea about the location of the user based on their IP address. This information is gathered on a "best guess" effort, and it may be somewhat inaccurate. Still, for some services this information can be useful. It can be turned on using `requestExtendedUserInfo: true`. The default is that no extended user information is provided. It is absolutely safe to turn on this feature, even if the profile doesn't support it. In that case, however, you won't get any extended user info.
 
