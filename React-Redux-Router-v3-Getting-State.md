@@ -78,6 +78,8 @@ export default rootReducer
 
 It imports various specific reducers, and combines them into a root reducer using `combineReducers`. If you're familiar with Redux, this pattern should be clear.
 
+### Server side rendering and initial state
+
 As a result of our Server Side Rendering, a new state must passed into the web page. This is done inside a script tag. It looks something like this:
 
 ```<script>window.__INITIALSTATE__ = {state:{foo:"bar"}}</script>```
@@ -97,3 +99,5 @@ const store = createStore(
     composeEnhancers(applyMiddleware(...configMiddleware))
 );
 ```
+
+The process of loading the state received from a server is called 'hydration'. 
