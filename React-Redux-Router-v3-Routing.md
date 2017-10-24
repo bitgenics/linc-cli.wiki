@@ -1,5 +1,6 @@
 # Routing
 
+### `config.router`
 
 ```
 import routes from './routes';
@@ -91,3 +92,5 @@ ReactDOM.render(
     document.getElementById('root')
 );
 ```
+
+In stead of simply using the routes directly, we use the router from the configuration object: `config.router.routes`. No need to include the routes directly anymore, obviously. 
