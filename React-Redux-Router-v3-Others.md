@@ -35,7 +35,7 @@ It's possible to include CSS files inside the configuration file. These will bec
 
 ### `config.polyfills` : `string`
 
-The configuration contains a section (basically a string) called `polyfills`. Polyfill is code that implements a feature in web browsers that do not support this feature. We've included a number of polyfills: `default`, `fetch`, `Symbol`, `Symbol.iterator`, `Array.prototype.find`. 
+The configuration contains a section (basically a string) called `polyfills`. Polyfill is code that implements a feature in web browsers that do not support this feature. We've included a number of polyfills: `default`, `fetch`, `Symbol`, `Symbol.iterator`, `Array.prototype.find`. You can pass in the required polyfills in the form of a comma-separated list. 
 
 ### Extended user information
 
