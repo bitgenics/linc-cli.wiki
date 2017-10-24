@@ -38,7 +38,7 @@ In the following paragraphs, we will look at the various configuration options m
 <a name="toc"></a>
 ## Table of Contents 
 
-1. [Routing](#routing)
+1. [Routing](React-Redux-Router-v3-Routing)
 2. [Getting State](#state)
 3. [Higher Order Components](#higher-order)
 4. [Rendering](#rendering)
