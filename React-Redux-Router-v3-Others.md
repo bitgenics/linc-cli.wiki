@@ -23,6 +23,7 @@ export default config
 There are a number of configuration options that we haven't discussed in any detail yet. 
 
 ### `config.head`
+#### - `config.head.helmet`
 
 As mentioned in the introduction, it's possible to use Helmet for the HTTP headers. Simply include the line `helmet: Helmet` in the `head` section. Don't forget to `import Helmet from 'react-helmet'` of course. 
 
