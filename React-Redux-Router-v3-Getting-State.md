@@ -1,5 +1,9 @@
 # Getting State
 
+### `config.redux`
+####   `config.redux.reducer`
+####   `config.redux.middleware`
+
 ```
 import thunk from 'redux-thunk'
 import reducer from './reducers';
@@ -16,7 +20,9 @@ const config = {
 export default config;
 ```
 
-As explained in the introduction, this page assumed we will handle state using Redux and Thunk (the latter for handling asynchronous actions). In order to make this work, we need to include `thunk` (from `redux-thunk`) and our own reducers, which we will put in the directory `reducers/`. We will also have actions, which we will put in the directory `actions`/, which will be explicitly imported into the reducers.
+As explained in the introduction, this page assumed we will handle state using Redux and Thunk (the latter for handling asynchronous actions). In order to make this work, we need to include `thunk` (from `redux-thunk`) and our own reducers, which we will put in the directory `reducers/`. You can define the root reducer in `config.redux.reducer`, as shown in the example. You can define the middleware, which is an array, in `config.redux.middleware`. 
+
+We will also have actions, which we will put in the directory `actions`/, which will be explicitly imported into the reducers.
 
 Since we're using Redux, we will need to add a provider and a store to the app. Also, since we're adding middleware (`thunk`) to Redux, we're going to have to deal with this too. Here is the updated `index.js`:
 
