@@ -1,6 +1,7 @@
 # Routing
 
 ### `config.router`
+#### - `config.router.routes`
 
 ```
 import routes from './routes';
