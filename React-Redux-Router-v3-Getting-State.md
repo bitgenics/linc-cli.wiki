@@ -2,7 +2,7 @@
 
 ### `config.redux`
 ####   - `config.redux.reducer` (`Reducer`)
-####   - `config.redux.middleware` (`[]`)
+####   - `config.redux.middleware` (`[Middleware]`)
 
 ```
 import thunk from 'redux-thunk'
