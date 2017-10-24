@@ -39,7 +39,7 @@ In the following paragraphs, we will look at the various configuration options m
 ## Table of Contents 
 
 1. [Routing](React-Redux-Router-v3-Routing)
-2. [Getting State](React-Redux-Router-v3-Routing-Getting-State)
+2. [Getting State](React-Redux-Router-v3-Getting-State)
 3. [Higher Order Components](#higher-order)
 4. [Rendering](#rendering)
 5. [Others](#rendering)
