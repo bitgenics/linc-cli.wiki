@@ -43,6 +43,6 @@ The configuration contains a section (basically a string) called `polyfills`. Po
 
 Some profiles support extended user information. This gives you an idea about the location of the user based on their IP address. This information is gathered on a "best guess" effort, and it may be somewhat inaccurate. Still, for some services this information can be useful. It can be turned on using `requestExtendedUserInfo: true`. The default is that no extended user information is provided. It is absolutely safe to turn on this feature, even if the profile doesn't support it. In that case, however, you won't get any extended user info.
 
-If you do get extended user info, it will be passed in the HTML as a script tag (just like the state). It will look something like this (the actual information in the example is bogus): 
+If you do get extended user info, it will be passed in the HTML as a script tag (just like the state). It will look something like this (the actual information in this example is bogus): 
 
 ```<script>window.__USER_INFO__ = {"ip":"10.0.0.1","country_code":"","country_name":"","region_code":"","region_name":"","city":"","zip_code":"","time_zone":"","latitude":0,"longitude":0,"metro_code":0};</script>```
