@@ -1,3 +1,5 @@
+[Home](Generic-React)
+
 # Getting State
 
 ### `config.redux`
