@@ -1,4 +1,4 @@
-# React Redux Router (v3)
+# Generic React
 
 ## Introduction
 
