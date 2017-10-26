@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This page describes the configuration options for single page applications based on React (version 15), Redux and Router version 3. The Linc configuration is stored in a file called `linc.config.js` which can be found in the `src/` directory after running `linc init`. The default version looks a bit like this: 
+This page describes the configuration options for single page applications based on React (version 15). It supports Redux and Router version 3. Router version 4 will follow soon. The Linc configuration is stored in a file called `linc.config.js` which can be found in the `src/` directory after running `linc init`. The default version looks a bit like this: 
 
 ```
 import thunk from 'redux-thunk'
