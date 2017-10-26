@@ -1,4 +1,4 @@
-### React Redux Router v3
+### Generic React
 
 0. [Home](React-Redux-Router-v3)
 1. [Routing](React-Redux-Router-V3-Routing)
