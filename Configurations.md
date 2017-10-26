@@ -6,4 +6,4 @@ We have created several Wiki pages to explain the various options in the configu
 
 ### Linc supported technology stacks
 
-[React Redux Routerv3](React-Redux-Router-v3)
+[React with Redux and Routerv3](React-Redux-Router-v3)
