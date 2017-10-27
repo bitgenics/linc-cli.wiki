@@ -1,6 +1,6 @@
 [Home](Generic-React)
 
-# Routing
+# Generic React - Routing
 
 ### `config.router`
 #### - `config.router.routes` : `Route`
