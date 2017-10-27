@@ -53,7 +53,7 @@ const config = {
     redux: {
         reducer: reducer,
         middleware: [thunk]
-    }
+    },
     // ...
 }
 ```
@@ -99,7 +99,7 @@ const config = {
     // ...
     router: {
         routes: routes
-    }
+    },
     // ...
 }
 ```
