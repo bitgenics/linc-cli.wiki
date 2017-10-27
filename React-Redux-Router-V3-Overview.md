@@ -7,6 +7,7 @@ This sections describes the various configuration options available to you. The 
 The top-level object containing the configuration. It may contains the following options.
 
 ### - `config.head`
+#### - `config.head.helmet`
 
 Use this to configure headers. Supports `react-helmet` at this time using the option `config.head.helmet`. 
 
@@ -39,6 +40,8 @@ const config = {
 ```
 
 ### - `config.redux`
+#### - `config.redux.middleware`
+#### - `config.redux.reducer`
 
 Configure state management when handled by Redux. Supports the options `config.redux.reducer` to configure the root reducer and `config.redux.middleware` to configure the list of middleware you want to include. The latter is an array. Use it, for instance, if you want to include `redux-thunk` (thunk) in your project.
 
@@ -87,6 +90,7 @@ const config = {
 ```
 
 ### - `config.router`
+#### - `config.router.routes`
 
 Configure the router by virtue of the option `config.router.routes`. At this time, we only support `react-router` version 3, but version 4 will follow soon.
 
