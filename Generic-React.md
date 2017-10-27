@@ -37,7 +37,7 @@ This document describes the configuration options for apps based around React, R
 
 ## Table of Contents 
 
-1. [How to start](React-Redux-Router-v3-Bare-App)
+1. [How to start](React-Redux-Router-v3-Start)
 2. [Routing](React-Redux-Router-v3-Routing)
 3. [Getting State](React-Redux-Router-v3-Getting-State)
 4. [Others](React-Redux-Router-v3-Others)
