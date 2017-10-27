@@ -1,4 +1,4 @@
-# How to  start
+# Generic React - How to  start
 
 ### `config.root`
 
