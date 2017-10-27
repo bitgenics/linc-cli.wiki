@@ -1,6 +1,6 @@
 [Home](Generic-React)
 
-# Getting State
+# Generic React - Getting State
 
 ### `config.redux`
 ####   - `config.redux.reducer` : `Reducer`
