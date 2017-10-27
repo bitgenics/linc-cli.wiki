@@ -31,7 +31,6 @@ import routes from './routes';
 import reducer from './reducers';
 
 //Have any top level css or images? Import them here
-import 'bootstrap/dist/css/bootstrap.css'
 import './index.css';
 
 const config = {
