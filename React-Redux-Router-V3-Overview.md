@@ -1,4 +1,4 @@
-# Overview
+# Generic React - Overview
 
 This sections describes the various configuration options available to you. The configuration is contained in the file `linc.config.js`, which usually resides in `src/` in a React application.
 
