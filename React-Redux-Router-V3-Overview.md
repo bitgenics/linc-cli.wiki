@@ -10,7 +10,7 @@ The top-level object containing the configuration. It may contains the following
 
 Use this to configure headers. Supports `react-helmet` at this time using the option `config.head.helmet`. 
 
-### Example
+*Example*
 
 ```
 import Helmet from 'react-helmet'
@@ -28,7 +28,7 @@ const config = {
 
 Contains a list of polyfills that should be loaded. The list is a string of comma-separated polyfill names.
 
-#### Example
+*Example*
 
 ```
 const config = {
@@ -42,7 +42,7 @@ const config = {
 
 Configure state management when handled by Redux. Supports the options `config.redux.reducer` to configure the root reducer and `config.redux.middleware` to configure the list of middleware you want to include. The latter is an array. Use it, for instance, if you want to include `redux-thunk` (thunk) in your project.
 
-#### Example
+*Example*
 
 ```
 import reducer from `./reducers'
@@ -62,7 +62,7 @@ const config = {
 
 Request extended user information (based on IP address of request) with information about user's location (estimated). Set to `true` if you want this information. Set to `false` or omit if you don't need it. Please note that not all profiles support this option.
 
-#### Example 
+*Example*
 
 ```
 const config = {
@@ -76,7 +76,7 @@ const config = {
 
 Describes the root of the application. Mirrors `index.js`. 
 
-#### Example
+*Example*
 
 ```
 const config = {
@@ -90,7 +90,7 @@ const config = {
 
 Configure the router by virtue of the option `config.router.routes`. At this time, we only support `react-router` version 3, but version 4 will follow soon.
 
-#### Example
+*Example*
 
 ```
 import routes from './routes'
