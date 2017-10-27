@@ -6,26 +6,26 @@ This sections describes the various configuration options available to you. The 
 
 The top-level object containing the configuration. It may contains the following options.
 
-### `config.head`
+### - `config.head`
 
 Configure headers. Supports `react-helmet` at this time using the option `config.head.helmet`. 
 
-### `config.polyfills`
+### - `config.polyfills`
 
 Contains a list of polyfills that should be loaded. The list is a string of comma-separated polyfill names.
 
-### `config.redux`
+### - `config.redux`
 
-Configure state management when handled by Redux. Supports the options `config.redux.reducer` to configure the root reducer and `config.redux.middleware` to configure the list of middleware you want to include. The latter is an array.
+Configure state management when handled by Redux. Supports the options `config.redux.reducer` to configure the root reducer and `config.redux.middleware` to configure the list of middleware you want to include. The latter is an array. Use it, for instance, if you want to include `redux-thunk` (thunk) in your project.
 
-### `config.requestExtendedUserInfo`
+### - `config.requestExtendedUserInfo`
 
 Request extended user information (based on IP address of request) with information about user's location (estimated). Set to `true` if you want this information. Set to `false` or omit if you don't need it. Please note that not all profiles support this option.
 
-### `config.root`
+### - `config.root`
 
 Describes the root of the application. Mirrors `index.js`. 
 
-### `config.router`
+### - `config.router`
 
 Configure the router by virtue of the option `config.router.routes`. At this time, we only support `react-router` version 3, but version 4 will follow soon.
