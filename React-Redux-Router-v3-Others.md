@@ -1,6 +1,6 @@
 [Home](Generic-React)
 
-# Others 
+# Generic React - Others 
 
 ```
 import Helmet from 'react-helmet'
