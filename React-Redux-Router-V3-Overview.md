@@ -77,7 +77,7 @@ const config = {
 
 ### - `config.root`
 
-Describes the root of the application. Mirrors `index.js`. 
+Describes the root of the application. In a sense, it mirrors `index.js`. 
 
 *Example:*
 
