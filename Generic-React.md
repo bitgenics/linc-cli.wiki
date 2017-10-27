@@ -20,7 +20,7 @@ const config = {
 export default config
 ```
 
-This is sufficient if your app doesn't have routing nor state management (like Redux).
+This is sufficient if your app doesn't have routing nor state management (like Redux). More information about this can be found in the section "[How to start](React-Redux-Router-v3-Start)".
 
 A more elaborate version, which includes Router and Redux support, looks a bit like this: 
 
