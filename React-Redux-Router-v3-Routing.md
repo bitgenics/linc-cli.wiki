@@ -97,3 +97,5 @@ ReactDOM.render(
 ```
 
 In stead of simply using the routes directly, we use the router from the configuration object: `config.router.routes`. No need to include the routes directly anymore, obviously. 
+
+Next: [Getting State](React-Redux-Router-v3-Getting-State)
