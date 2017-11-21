@@ -48,3 +48,5 @@ Some profiles support extended user information. This gives you an idea about th
 If you do get extended user info, it will be passed in the HTML as a script tag (just like the state). It will look something like this (the actual information in this example is bogus): 
 
 ```<script>window.__USER_INFO__ = {"ip":"10.0.0.1","country_code":"","country_name":"","region_code":"","region_name":"","city":"","zip_code":"","time_zone":"","latitude":0,"longitude":0,"metro_code":0};</script>```
+
+Next: [Overview](React-Redux-Router-V3-Overview)
