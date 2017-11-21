@@ -21,3 +21,5 @@ export default config
 At the top of the file, we import the application (or `App`) that was created by `create-react-app`. You will also need to import any style sheets (CSS files) that are imported in `src/index.js`. In the configuration object, we mention a couple of polyfills we want to import, and the most important option `root`. The configuration file takes over the role of the file `src/index.js`, which is why you have to include the relevant style sheets too. 
 
 Test your app locally by running `linc build` then `linc serve`. This will enable you to view and test your app locally before deploying.
+
+Next: [Routing](React-Redux-Router-v3-Routing)
