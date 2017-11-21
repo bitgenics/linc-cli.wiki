@@ -108,4 +108,6 @@ const store = createStore(
 );
 ```
 
-The process of loading the state received from a server is called 'hydration'. 
+The process of loading the state received from a server is called 'hydration'.
+
+Next: [Others](React-Redux-Router-v3-Others)
