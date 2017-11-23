@@ -131,6 +131,8 @@ Need help? Facing a problem? Please email us at help@bitgenics.io.
 Listening on http://localhost:3000
 ```
 
+This URL will be opened in a browser automatically.
+
 ### Create a new user
 
 So far, you've been able to use LINC without "going on the internet". This is about to 
