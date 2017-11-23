@@ -33,6 +33,7 @@ simply add -h to show the options for the subcommand, like so:
 Initialising a project (we call it a site) is easy too. Just run `linc init` (`create` is an alias of `init`, so that works too) in a directory that is set up as an npm package (meaning that at some point you've run `npm init` to create `package.json`). This command will run you through a couple of questions about your site (look at it as a project). At this point, you will only need to provide information that is necessary to use LINC locally. After initialising, you can build your site using `linc build`, and run it locally from your machine using `linc serve`. 
 
 ```
+$ linc init
 
 If you experience any problems or have any questions 
 while using LINC, please email us at help@bitgenics.io.
@@ -103,14 +104,35 @@ type `linc build`. It takes a few moments to finish the build, so please be pati
 result of the build is a directory called `dist`, which contains the information we need
 to ultimately deploy your site. 
 
-![alt text](https://cloud.githubusercontent.com/assets/468748/25605385/0a5c948c-2f3d-11e7-8636-271d066a9028.png "linc build")
+```
+$ linc build
+
+If you experience any problems or have any questions 
+while using LINC, please email us at help@bitgenics.io.
+
+Building. Please wait...
+Using build profile: linc-profile-generic-react
+Creating a client package. This can take a minute or two..
+Created client package
+Now working on server package
+Created server package
+Done! The new build can be found in the folder 'dist'.
+You can also try your new version locally by running 'linc serve'.
+```
 
 ### Run your new site locally
 
 You can run your new build using the command `linc serve`. It will start a web server on
 your machine, listening on port 3000 (`http://localhost:3000`).
 
-![alt text](https://cloud.githubusercontent.com/assets/468748/25605400/26610d02-2f3d-11e7-95ec-862ea80043f7.png "linc serve")
+```
+$ linc serve
+
+If you experience any problems or have any questions 
+while using LINC, please email us at help@bitgenics.io.
+
+Listening on http://localhost:3000
+```
 
 ### Create a new user
 
