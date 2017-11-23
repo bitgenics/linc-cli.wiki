@@ -2,6 +2,27 @@
 
 `linc -h` will show you the available commands. 
 
+```
+$ linc help
+Commands:
+  build              Build & package a site for deployment
+  clean              Clean project directory (removes 'dist')
+  domain <command>   Manage your domains
+  init               Initialise a new site locally             [aliases: create]
+  publish            Publish your site                         [aliases: deploy]
+  serve              Start local web server
+  show               Show information about your site
+  site <command>     Manage your site
+  slack <command>    Manage your Slack
+  user <command>     Manage your user settings
+  vcs <command>      Manage your version control system
+  webhook <command>  Manage your webhooks
+
+Options:
+  --version   Show version number                                      [boolean]
+  -h, --help  Show help                                                [boolean]
+```
+
 ![alt text](https://user-images.githubusercontent.com/468748/29306068-4d43ad7e-81ce-11e7-861a-2ad589971a6b.png "linc usage")
 
 If a command has subcommands, like `linc domain`, 
