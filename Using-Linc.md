@@ -149,20 +149,17 @@ Releasing a new version for your site, means coupling a certain deployment (base
 unique deployment ID) with a custom domain you've added. Simply run `linc site release` and 
 answer a few questions: a) the domain(s) to release to and b) which deployment key to use.
 
+Here's an example:
+
 ```
 $ linc site release
 
 If you experience any problems or have any questions 
 while using LINC, please email us at help@bitgenics.io.
 
-Here are the most recent domains for coffee-bean-ninja:
-     A) help.coffeebean.ninja
-     B) linc.coffeebean.ninja
-     C) test.coffeebean.ninja
-     D) local.coffeebean.ninja
-     E) www.coffeebean.ninja
-     F) devs.coffeebean.ninja
-     G) apps.coffeebean.ninja
+Here are the most recent domains for linc-demo:
+     A) apps.linc-demo.io
+     B) demo.linc-demo.io
 
 You can select one or more domains to release (using the same deployment key).
 Simply type the letters associated with all the domains you want to release,
@@ -175,16 +172,10 @@ Here are the most recent deployments for coffee-bean-ninja:
      A) 8fff3454  Changed title
      B) fd32a680  Test deployment
      C) 9432c41a  Test the spinner functionality
-     D) 1a56e4ec  This should get a new codeId, I guess.
-     E) dc82ec82  [GitHub] Updated profile version.
-     F) c838eecd  Previous deploy through GitHub failed
 Deployment key for release: (A) A
 
 Release(s) successfully created.
 ```
-
-![alt text](https://cloud.githubusercontent.com/assets/468748/25605465/852d3a36-2f3d-11e7-908d-1408b22463ec.png
- "linc release")
 
 Once you've released to a certain custom domain, you can use that domain for your site. 
 If you want to release again, simply re-run `linc site release`, and choose a different 
