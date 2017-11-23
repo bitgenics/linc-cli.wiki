@@ -126,8 +126,7 @@ your machine, listening on port 3000 (`http://localhost:3000`).
 ```
 $ linc serve
 
-If you experience any problems or have any questions 
-while using LINC, please email us at help@bitgenics.io.
+Need help? Facing a problem? Please email us at help@bitgenics.io.
 
 Listening on http://localhost:3000
 ```
