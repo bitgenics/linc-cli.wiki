@@ -35,8 +35,7 @@ Initialising a project (we call it a site) is easy too. Just run `linc init` (`c
 ```
 $ linc init
 
-If you experience any problems or have any questions 
-while using LINC, please email us at help@bitgenics.io.
+Need help? Facing a problem? Please email us at help@bitgenics.io.
 
   _     ___ _   _  ____ 
  | |   |_ _| \ | |/ ___|
@@ -107,8 +106,7 @@ to ultimately deploy your site.
 ```
 $ linc build
 
-If you experience any problems or have any questions 
-while using LINC, please email us at help@bitgenics.io.
+Need help? Facing a problem? Please email us at help@bitgenics.io.
 
 Building. Please wait...
 Using build profile: linc-profile-generic-react
@@ -224,8 +222,7 @@ Here's an example:
 ```
 $ linc site release
 
-If you experience any problems or have any questions 
-while using LINC, please email us at help@bitgenics.io.
+Need help? Facing a problem? Please email us at help@bitgenics.io.
 
 Here are the most recent domains for linc-demo:
      A) apps.linc-demo.io
